@@ -1,0 +1,26 @@
+# 22 
+ls /home 
+# 23
+ls/dev ls/etc ls/home ls/usr
+#24
+mkdir ~/cat1
+#25
+mkdir -p ~/cat1/cat2/cat3/cat4
+#26 
+rm -r~/cat3/cat4
+#27
+touch ~/file1.txt ~/program1.c
+#28
+cp ~/*.txt ~/cat1/
+#29
+cp ~/*.c ~/cat1/cat2/
+#30
+cp -r ~/cat1 ~/cat1b
+#31
+rm ~/cat1/cat2/*
+#32 
+rm -r ~/cat1b
+#33
+mv ~/cat1/file1.txt ~/cat1/newname.txt
+#34
+mv ~/cat1/cat2 ~/cat2b
